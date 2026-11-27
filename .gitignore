@@ -1,2 +1,8 @@
 _site/
-
+/background/
+/font/
+/cv/
+/headshot/
+**/images/robot-doctor.webp
+**/assets/fonts/denim-webfont.*
+/.sass-cache/

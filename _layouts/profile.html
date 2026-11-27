@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {% include seo.html %}
+  <link rel="stylesheet" href="{{ '/assets/css/denim.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/profile.css' | relative_url }}">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="mast">
+    <a class="brand" href="{{ '/' | relative_url }}">Runze Yan</a>
+    <nav aria-label="Main navigation">
+      {% for link in site.data.navigation.main %}
+        <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
+      {% endfor %}
+    </nav>
+  </header>
+  <main id="main">
+    {{ content }}
+  </main>
+  <footer><span>Runze Yan, PhD</span><a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a></footer>
+  <script>
+    function openSection(hash) {
+      const panel = document.getElementById(hash.slice(1));
+      if (panel instanceof HTMLDetailsElement) panel.open = true;
+    }
+    document.querySelectorAll('nav a').forEach(link => {
+      link.addEventListener('click', () => openSection(link.hash));
+    });
+    window.addEventListener('hashchange', () => openSection(location.hash));
+    openSection(location.hash);
+  </script>
+</body>
+</html>

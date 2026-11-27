@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Runze Yan"
 title_separator          : "-"
 name                     : &name "Runze Yan"
-description              : &description "personal description"
+description              : &description "Runze Yan studies machine learning, wearable sensing, and mobile health at Emory University."
 url                      : "https://runz96.github.io" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "Runz96/Runz96.github.io"
@@ -81,13 +81,13 @@ analytics:
 # Site Author
 author:
   name             : "Runze Yan"
-  avatar           : "profile.png"
-  bio              : "Ph.D. Candidate in Systems and Information Engineering at University of Virginia"
-  location         : "Charlottesville, VA"
+  avatar           : "runze-yan.jpg"
+  bio              : "Assistant Professor, Nell Hodgson Woodruff School of Nursing, Emory University"
+  location         : "Atlanta, GA"
   employer         :
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   googlescholar    : "https://scholar.google.com/citations?user=GnubTzsAAAAJ&hl=en"
-  email            : "ry4jr@virginia.edu"
+  email            : "runze.yan@emory.edu"
   researchgate     :  # example: "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :
